@@ -1,2 +1,2 @@
-# Agile-Team-Project
-mini project for agile practical
+# Wordslay-cs
+mini project for agile practical containing computer science wordly concepts
